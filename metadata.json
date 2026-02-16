@@ -1,0 +1,5 @@
+{
+  "name": "MonoTask V2",
+  "description": "A high-contrast, minimalist ticket management system optimized for desktop and mobile. Features specific priority queues including V2 planning and future tasks, integrated with Supabase.",
+  "requestFramePermissions": []
+}
